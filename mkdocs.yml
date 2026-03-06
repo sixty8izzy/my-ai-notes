@@ -1,0 +1,45 @@
+site_name: AI Engineering Notes
+site_url: https://YOUR_GITHUB_USERNAME.github.io/my-ai-notes/
+site_description: My AI engineering learnings and experiments
+site_author: Mike
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+
+nav:
+  - Home: index.md
+  - Fundamentals:
+    - fundamentals/index.md
+  - Projects:
+    - projects/index.md
+  - Resources: resources.md
